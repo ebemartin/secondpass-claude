@@ -1,0 +1,23 @@
+{
+  "name": "secondpass-claude",
+  "owner": {
+    "name": "SecondPass",
+    "url": "https://secondpass.dev"
+  },
+  "description": "SecondPass verification skill for Claude Code. Checks the agent's change before it is committed.",
+  "plugins": [
+    {
+      "name": "secondpass",
+      "source": "./",
+      "description": "Verify an AI agent's change before it is committed. Catches weakened tests, edited CI, secrets, scope drift, and imports that do not exist. Runs the SecondPass CLI when it is installed.",
+      "category": "code-quality",
+      "tags": [
+        "code-review",
+        "verification",
+        "testing",
+        "agents",
+        "pre-commit"
+      ]
+    }
+  ]
+}

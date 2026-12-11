@@ -1,0 +1,21 @@
+{
+  "name": "secondpass",
+  "displayName": "SecondPass",
+  "version": "0.1.0",
+  "description": "Verify an AI agent's change before it is committed. Catches weakened tests, edited CI, secrets, scope drift, and imports that do not exist. Runs the SecondPass CLI when it is installed.",
+  "author": {
+    "name": "SecondPass",
+    "url": "https://secondpass.dev"
+  },
+  "homepage": "https://secondpass.dev",
+  "repository": "https://github.com/ebemartin/secondpass-claude",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "code-review",
+    "verification",
+    "testing",
+    "agents",
+    "pre-commit"
+  ]
+}
