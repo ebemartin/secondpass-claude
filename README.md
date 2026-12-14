@@ -1,10 +1,10 @@
 # SecondPass for Claude Code
 
-A free Claude Code plugin and skill that makes the agent verify its own change
-before it says the work is done. It checks the diff for weakened or skipped
-tests, edited CI or test config, secrets in changed files, scope drift, and
-imports that do not exist. When the SecondPass CLI is installed, the skill runs
-`secondpass check --changed`, relays the real exit code, and stops when the
+A free Claude Code plugin and skill that gives the agent a verification
+checklist before it says the work is done. It checks the diff for weakened or
+skipped tests, edited CI or test config, secrets in changed files, scope drift,
+and imports that do not exist. When the SecondPass CLI is installed, the skill
+runs `secondpass check --changed`, relays the real exit code, and stops when the
 check fails.
 
 The plugin is the free integration. The verification engine is the proprietary
@@ -86,8 +86,8 @@ blocks the commit until the test proves the behavior again.
 ## Links
 
 - Site: https://secondpass.dev
-- Skill preview: https://secondpass-skill.pages.dev
-- License: https://buy.polar.sh/polar_cl_aaATLCW6j5k1uuwGuXq9n2EzbfC4Hg84WlW423lzO9r
+- Free skills: https://secondpass.dev/skills
+- License: https://buy.polar.sh/polar_cl_UUfJy06f4WOe33nNXrnGm4BEiAgPYhkK4ZBe21IdXqS (30% off for the first 50 buyers)
 - Issues: https://github.com/ebemartin/secondpass-claude/issues
 
 ## License
